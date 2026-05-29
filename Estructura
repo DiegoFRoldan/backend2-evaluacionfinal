@@ -1,0 +1,25 @@
+FinalBackendII/
+├── .env                      # Variables de entorno
+├── .env.example              # Ejemplo de configuración
+├── package.json
+├── server.js                 # Entry point
+└── src/
+    ├── config/
+    │   ├── database.js      # Conexión a MongoDB
+    │   └── passport.js      # Configuración global de Passport
+    ├── controllers/
+    │   ├── authController.js
+    │   └── userController.js
+    ├── middlewares/
+    │   ├── authMiddleware.js # Verifica JWT
+    │   └── roleMiddleware.js # Verifica Roles
+    ├── models/
+    │   └── User.js          # Esquema de Mongoose
+    ├── routes/
+    │   ├── authRoutes.js
+    │   └── userRoutes.js
+    ├── strategies/
+    │   ├── localStrategy.js
+    │   └── githubStrategy.js
+    └── utils/
+        └── generateToken.js # Utilidad para firmar JWT

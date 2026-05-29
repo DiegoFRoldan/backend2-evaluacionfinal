@@ -1,0 +1,19 @@
+[Cliente] 
+    |
+    v
+POST /login (Email/Pass)
+    |
+    v
+[Passport Local Strategy] --Verifica en BD--> 
+    | (Error) -> 401 No autorizado
+    v (OK)
+[Generar JWT] -> Firmar con HMAC SHA256
+    |
+    v
+[Set-Cookie] -> httpOnly, Secure, SameSite
+    |
+    v
+[Servidor] -> Guardar sesión en MongoStore (para /session check)
+    |
+    v
+[Cliente] -> Recibe JSON + Cookie
